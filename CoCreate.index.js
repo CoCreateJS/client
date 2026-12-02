@@ -306,6 +306,7 @@ dependency("observer", import(/* webpackChunkName: "observer" */ "@cocreate/obse
 dependency("db", import(/* webpackChunkName: "db" */ "@cocreate/db"));
 dependency("config", import(/* webpackChunkName: "config" */ "@cocreate/config"));
 lazyLoad("socket", "[socket='true']", () => import(/* webpackChunkName: "socket" */ "@cocreate/socket"));
+dependency("worker", import(/* webpackChunkName: "worker" */ "@cocreate/worker"));
 dependency("events", import(/* webpackChunkName: "events" */ "@cocreate/events"));
 lazyLoad("crud", "[crud='true'], [database], [array]", () => import(/* webpackChunkName: "crud" */ "@cocreate/crud/client"));
 lazyLoad("crdt", "[crdt='true']", () => import(/* webpackChunkName: "crdt" */ "@cocreate/crdt"));

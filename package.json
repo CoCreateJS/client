@@ -80,6 +80,7 @@
     "@cocreate/utils": "^2.0.2",
     "@cocreate/validation": "^2.0.1",
     "webpack": "^5.109.1",
-    "@cocreate/socket": "^3.0.0"
+    "@cocreate/socket": "^3.0.0",
+    "@cocreate/worker": "^1.0.0"
   }
 }

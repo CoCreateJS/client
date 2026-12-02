@@ -134,6 +134,11 @@ module.exports = {
             path: "../modules/socket",
             repo: "github.com/CoCreateJS/socket.git"
         },
+        worker: {
+            import: "@cocreate/worker",
+            path: "../modules/worker",
+            repo: "github.com/CoCreateJS/worker.git"
+        },
         events: {
             import: "@cocreate/events",
             path: "../modules/events",
