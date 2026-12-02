@@ -111,29 +111,22 @@ module.exports = {
         "element-prototype": {
             import: "@cocreate/element-prototype",
             path: "../modules/element-prototype",
-            repo: "github.com/cocreatejs/CoCreate-element-prototype.git"
+            repo: "github.com/cocreatejs/element-prototype.git"
         },
         observer: {
             import: "@cocreate/observer",
             path: "../modules/observer",
-            repo: "github.com/cocreatejs/CoCreate-observer.git"
+            repo: "github.com/cocreatejs/observer.git"
         },
-        indexeddb: {
-            import: "@cocreate/indexeddb",
-            selector: "[storage*='indexeddb']",
-            path: "../storages/indexeddb",
-            repo: "github.com/cocreatejs/CoCreate-indexeddb.git"
-        },
-        localstorage: {
-            import: "@cocreate/local-storage",
-            selector: "[storage*='localstorage'], [localstorage-set], [localstorage-get]",
-            path: "../modules/local-storage",
-            repo: "github.com/cocreatejs/CoCreate-local-storage.git"
+        db: {
+            import: "@cocreate/db",
+            path: "../modules/db",
+            repo: "github.com/cocreatejs/db.git"
         },
         config: {
             import: "@cocreate/config",
             path: "../modules/config",
-            repo: "github.com/cocreatejs/CoCreate-config.git"
+            repo: "github.com/cocreatejs/config.git"
         },
         socket: {
             import: "@cocreate/socket",
@@ -144,89 +137,84 @@ module.exports = {
         events: {
             import: "@cocreate/events",
             path: "../modules/events",
-            repo: "github.com/cocreatejs/CoCreate-events.git"
+            repo: "github.com/cocreatejs/events.git"
         },
         crud: {
             import: "@cocreate/crud/client",
             selector: "[crud='true'], [database], [array]",
             path: "../modules/crud",
-            repo: "github.com/cocreatejs/crud-server.git"
+            repo: "github.com/cocreatejs/crud.git"
         },
         crdt: {
             import: "@cocreate/crdt",
             selector: "[crdt='true']",
             path: "../modules/crdt",
-            repo: "github.com/cocreatejs/CoCreate-crdt.git"
+            repo: "github.com/cocreatejs/crdt.git"
         },
         state: {
             import: "@cocreate/state",
             selector: "link[state_to][state_id][key], link[parse]",
             path: "../modules/state",
-            repo: "github.com/cocreatejs/CoCreate-state.git"
+            repo: "github.com/cocreatejs/state.git"
         },
         aria: {
             import: "@cocreate/aria",
             selector: "[aria-controls], [aria-selected]",
             path: "../modules/aria",
-            repo: "github.com/cocreatejs/CoCreate-aria.git"
+            repo: "github.com/cocreatejs/aria.git"
         },
         cache: {
             import: "@cocreate/cache",
             selector: "[cache='true']",
             path: "../modules/cache",
-            repo: "github.com/cocreatejs/CoCreate-cache.git"
+            repo: "github.com/cocreatejs/cache.git"
         },
         pwa: {
             import: "@cocreate/pwa",
             path: "../modules/pwa",
-            repo: "github.com/cocreatejs/CoCreate-pwa.git"
-        },
-        organizations: {
-            import: "@cocreate/organizations",
-            path: "../modules/organizations",
-            repo: "github.com/cocreatejs/CoCreate-organizations.git"
+            repo: "github.com/cocreatejs/pwa.git"
         },
         cssParser: {
             import: "@cocreate/css-parser",
             selector: "link[array][object][key], link[parse]",
             path: "../modules/css-parser",
-            repo: "github.com/cocreatejs/CoCreate-css-parser.git"
+            repo: "github.com/cocreatejs/css-parser.git"
         },
         actions: {
             import: "@cocreate/actions",
             selector: "[actions]",
             path: "../modules/actions",
-            repo: "github.com/cocreatejs/CoCreate-actions.git"
+            repo: "github.com/cocreatejs/actions.git"
         },
         filter: {
             import: "@cocreate/filter",
             selector: "[filter-query]",
             path: "../modules/filter",
-            repo: "github.com/cocreatejs/CoCreate-filter.git"
+            repo: "github.com/cocreatejs/filter.git"
         },
         render: {
             import: "@cocreate/render",
             selector: "[render], [render-query], [template], template",
             path: "../modules/render",
-            repo: "github.com/cocreatejs/CoCreate-render.git"
+            repo: "github.com/cocreatejs/render.git"
         },
         file: {
             import: "@cocreate/file",
             selector: "[type='file'], [actions*='upload'], [actions*='download'], [actions*='saveLocally'], [actions*='import'], [actions*='export'], [actions*='createFile'], [actions*='deleteFile'], [actions*='createDirectory'], [actions*='deleteDirectory']",
             path: "../modules/file",
-            repo: "github.com/cocreatejs/CoCreate-file.git"
+            repo: "github.com/cocreatejs/file.git"
         },
         elements: {
             import: "@cocreate/elements",
             selector: "form, [src], [storage], [database], [array]",
             path: "../modules/elements",
-            repo: "github.com/cocreatejs/CoCreate-elements.git"
+            repo: "github.com/cocreatejs/elements.git"
         },
         api: {
             import: "@cocreate/api",
             selector: "[actions], [template_id]",
             path: "../modules/api",
-            repo: "github.com/cocreatejs/CoCreate-api.git"
+            repo: "github.com/cocreatejs/api.git"
         },
         plugins: {
             import: "@cocreate/plugins",
@@ -238,90 +226,90 @@ module.exports = {
             import: "@cocreate/position",
             selector: "[positionable], [moveable]",
             path: "../modules/position",
-            repo: "github.com/cocreatejs/CoCreate-position.git"
+            repo: "github.com/cocreatejs/position.git"
         },
         scroll: {
             import: "@cocreate/scroll",
             selector: "[scroll], [scroll-to], [scrollable-x], [scrollable-y]",
             path: "../modules/scroll",
-            repo: "github.com/cocreatejs/CoCreate-scroll.git"
+            repo: "github.com/cocreatejs/scroll.git"
         },
         resize: {
             import: "@cocreate/resize",
             selector: "[resize], [height='auto']",
             path: "../modules/resize",
-            repo: "github.com/cocreatejs/CoCreate-resize.git"
+            repo: "github.com/cocreatejs/resize.git"
         },
         users: {
             import: "@cocreate/users",
             selector: "[session], [actions*='signUp'], [actions*='signIn'], [actions*='signOut'], [user-status]",
             path: "../modules/users",
-            repo: "github.com/cocreatejs/CoCreate-users.git"
+            repo: "github.com/cocreatejs/users.git"
         },
         search: {
             import: "@cocreate/search",
             selector: "[search_id]",
             path: "../modules/search",
-            repo: "github.com/cocreatejs/CoCreate-search.git"
+            repo: "github.com/cocreatejs/search.git"
         },
         validation: {
             import: "@cocreate/validation",
             selector: "[actions*='validate'], [required]",
             path: "../modules/validation",
-            repo: "github.com/cocreatejs/CoCreate-validation.git"
+            repo: "github.com/cocreatejs/validation.git"
         },
         cursors: {
             import: "@cocreate/cursors",
             selector: "input, textarea, [contenteditable]",
             path: "../modules/cursors",
-            repo: "github.com/cocreatejs/CoCreate-cursors.git"
+            repo: "github.com/cocreatejs/cursors.git"
         },
         editor: {
             import: "@cocreate/editor",
             selector: "[editor], code[language], [contenteditable]:not([contenteditable=\"false\"]), input[crdt=\"true\"], textarea[crdt=\"true\"], iframe[crdt=\"true\"]",
             path: "../modules/editor",
-            repo: "github.com/cocreatejs/CoCreate-editor.git"
+            repo: "github.com/cocreatejs/editor.git"
         },
         clipboard: {
             import: "@cocreate/clipboard",
             selector: "[actions*='clipboard'], [clipboard-query]",
             path: "../modules/clipboard",
-            repo: "github.com/cocreatejs/CoCreate-clipboard.git"
+            repo: "github.com/cocreatejs/clipboard.git"
         },
         print: {
             import: "@cocreate/print",
             selector: "[actions*='print'], [print-query]",
             path: "../modules/print",
-            repo: "github.com/cocreatejs/CoCreate-print.git"
+            repo: "github.com/cocreatejs/print.git"
         },
         fullscreen: {
             import: "@cocreate/fullscreen",
             selector: "[fullscreen]",
             path: "../modules/fullscreen",
-            repo: "github.com/cocreatejs/CoCreate-fullscreen.git"
+            repo: "github.com/cocreatejs/fullscreen.git"
         },
         notification: {
             import: "@cocreate/notification",
             selector: "[actions*='notification']",
             path: "../modules/notification",
-            repo: "github.com/cocreatejs/CoCreate-notification.git"
+            repo: "github.com/cocreatejs/notification.git"
         },
         cli: {
             path: "../modules/cli",
-            repo: "github.com/cocreatejs/CoCreate-cli.git",
+            repo: "github.com/cocreatejs/cli.git",
             // exclude: ["git"]
         },
         docs: {
             path: "../modules/docs",
-            repo: "github.com/cocreatejs/CoCreate-docs.git"
+            repo: "github.com/cocreatejs/docs.git"
         },
         "lazy-loader": {
             path: "../modules/lazy-loader",
-            repo: "github.com/cocreatejs/CoCreate-lazy-loader.git"
+            repo: "github.com/cocreatejs/lazy-loader.git"
         },
         "scrollbar": {
             path: "../modules/scrollbar",
-            repo: "github.com/cocreatejs/CoCreate-scrollbar.git"
+            repo: "github.com/cocreatejs/scrollbar.git"
         }
     },
 

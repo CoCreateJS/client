@@ -303,8 +303,7 @@ if (typeof window !== 'undefined') {
 
 dependency("element-prototype", import(/* webpackChunkName: "element-prototype" */ "@cocreate/element-prototype"));
 dependency("observer", import(/* webpackChunkName: "observer" */ "@cocreate/observer"));
-lazyLoad("indexeddb", "[storage*='indexeddb']", () => import(/* webpackChunkName: "indexeddb" */ "@cocreate/indexeddb"));
-lazyLoad("localstorage", "[storage*='localstorage'], [localstorage-set], [localstorage-get]", () => import(/* webpackChunkName: "localstorage" */ "@cocreate/local-storage"));
+dependency("db", import(/* webpackChunkName: "db" */ "@cocreate/db"));
 dependency("config", import(/* webpackChunkName: "config" */ "@cocreate/config"));
 lazyLoad("socket", "[socket='true']", () => import(/* webpackChunkName: "socket" */ "@cocreate/socket"));
 dependency("events", import(/* webpackChunkName: "events" */ "@cocreate/events"));
@@ -314,7 +313,6 @@ lazyLoad("state", "link[state_to][state_id][key], link[parse]", () => import(/* 
 lazyLoad("aria", "[aria-controls], [aria-selected]", () => import(/* webpackChunkName: "aria" */ "@cocreate/aria"));
 lazyLoad("cache", "[cache='true']", () => import(/* webpackChunkName: "cache" */ "@cocreate/cache"));
 dependency("pwa", import(/* webpackChunkName: "pwa" */ "@cocreate/pwa"));
-dependency("organizations", import(/* webpackChunkName: "organizations" */ "@cocreate/organizations"));
 lazyLoad("cssParser", "link[array][object][key], link[parse]", () => import(/* webpackChunkName: "cssParser" */ "@cocreate/css-parser"));
 lazyLoad("actions", "[actions]", () => import(/* webpackChunkName: "actions" */ "@cocreate/actions"));
 lazyLoad("filter", "[filter-query]", () => import(/* webpackChunkName: "filter" */ "@cocreate/filter"));
