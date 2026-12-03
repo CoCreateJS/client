@@ -862,7 +862,7 @@ For example, an application may describe a request using a JavaScript object:
 
 ```javascript
 const payload = {
-	method: "db.object.read",
+	execute: "db.object.read",
 	array: "customers",
 	object: {
 		_id: "123"
