@@ -1,3 +1,22 @@
+# [3.0.0](https://github.com/CoCreateJS/client/compare/v2.0.0...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([933b251](https://github.com/CoCreateJS/client/commit/933b25194e25e2149373110745ac2c703be90fc1))
+
+
+### Bug Fixes
+
+* align CRUD methods with DB namespace ([e7462f9](https://github.com/CoCreateJS/client/commit/e7462f9fa31588516482ba37f0c31ededcf6bdec))
+* bump CoCreate dependency versions ([6c04927](https://github.com/CoCreateJS/client/commit/6c0492788e1f32abd3857a28464893c60915e530))
+* complete unified socket package migration ([c983f75](https://github.com/CoCreateJS/client/commit/c983f7558a551618652dc33e51be5a160839af57))
+* consolidate CRUD client and server packages ([3c1e63d](https://github.com/CoCreateJS/client/commit/3c1e63d85133029d701f2e3c66ccc2f9259f4f07))
+* standardize execute database payloads ([aacf621](https://github.com/CoCreateJS/client/commit/aacf6212f361a42ca7dfbe227d8cbcc72bea3515))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 # [2.0.0](https://github.com/CoCreateJS/CoCreate-client/compare/v1.80.0...v2.0.0) (2026-11-02)
 
 
