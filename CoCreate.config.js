@@ -108,10 +108,20 @@ module.exports = {
      * @property {string[]} [exclude] - Array of strings used to exclude the module from specific CLI commands.
      */
     modules: {
+        utils: {
+            import: "@cocreate/utils",
+            path: "../modules/utils",
+            repo: "github.com/CoCreateJS/utils.git"
+        },
         "element-prototype": {
             import: "@cocreate/element-prototype",
             path: "../modules/element-prototype",
             repo: "github.com/cocreatejs/element-prototype.git"
+        },
+        evaluate: {
+            import: "@cocreate/evaluate",
+            path: "../modules/evaluate",
+            repo: "github.com/cocreatejs/evaluate.git"
         },
         observer: {
             import: "@cocreate/observer",
@@ -128,9 +138,13 @@ module.exports = {
             path: "../modules/config",
             repo: "github.com/cocreatejs/config.git"
         },
+        coson: {
+            import: "@cocreate/coson",
+            path: "../modules/coson",
+            repo: "github.com/CoCreateJS/coson.git"
+        },
         socket: {
             import: "@cocreate/socket",
-            selector: "[socket='true']",
             path: "../modules/socket",
             repo: "github.com/CoCreateJS/socket.git"
         },
