@@ -311,7 +311,6 @@ dependency("coson", import(/* webpackChunkName: "coson" */ "@cocreate/coson"));
 dependency("socket", import(/* webpackChunkName: "socket" */ "@cocreate/socket"));
 dependency("worker", import(/* webpackChunkName: "worker" */ "@cocreate/worker"));
 dependency("events", import(/* webpackChunkName: "events" */ "@cocreate/events"));
-lazyLoad("crud", "[crud='true'], [database], [array]", () => import(/* webpackChunkName: "crud" */ "@cocreate/crud/client"));
 lazyLoad("crdt", "[crdt='true']", () => import(/* webpackChunkName: "crdt" */ "@cocreate/crdt"));
 lazyLoad("state", "link[state_to][state_id][key], link[parse]", () => import(/* webpackChunkName: "state" */ "@cocreate/state"));
 lazyLoad("aria", "[aria-controls], [aria-selected]", () => import(/* webpackChunkName: "aria" */ "@cocreate/aria"));

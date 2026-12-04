@@ -158,12 +158,6 @@ module.exports = {
             path: "../modules/events",
             repo: "github.com/cocreatejs/events.git"
         },
-        crud: {
-            import: "@cocreate/crud/client",
-            selector: "[crud='true'], [database], [array]",
-            path: "../modules/crud",
-            repo: "github.com/cocreatejs/crud.git"
-        },
         crdt: {
             import: "@cocreate/crdt",
             selector: "[crdt='true']",
