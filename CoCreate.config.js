@@ -217,6 +217,12 @@ module.exports = {
             path: "../modules/file",
             repo: "github.com/cocreatejs/file.git"
         },
+        fetch: {
+            import: "@cocreate/fetch",
+            selector: "[src], [source], [stream]",
+            path: "../modules/fetch",
+            repo: "github.com/cocreatejs/fetch.git"
+        },
         elements: {
             import: "@cocreate/elements",
             selector: "form, [src], [storage], [database], [array]",
