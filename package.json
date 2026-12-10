@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/client",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "A composable, declarative, data-driven JavaScript framework for building reactive, real-time, collaborative, offline-first web applications. Build low-code and no-code interfaces with standard HTML attributes or compose modular, framework-agnostic interfaces through the headless JavaScript API.",
   "keywords": [
     "cocreatejs",

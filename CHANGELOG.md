@@ -1,3 +1,15 @@
+# [3.1.0](https://github.com/CoCreateJS/client/compare/v3.0.0...v3.1.0) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([ddc4c3a](https://github.com/CoCreateJS/client/commit/ddc4c3adb3dfcce7d6ed88db503bd039ea40f547))
+
+
+### Features
+
+* **client:** load Fetch through module config ([cb579ea](https://github.com/CoCreateJS/client/commit/cb579ead7dbfd323ea724630435544e49594ce71))
+
 # [3.0.0](https://github.com/CoCreateJS/client/compare/v2.0.0...v3.0.0) (2026-12-04)
 
 
