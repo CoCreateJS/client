@@ -294,6 +294,12 @@ module.exports = {
             path: "../modules/editor",
             repo: "github.com/cocreatejs/editor.git"
         },
+        canvas: {
+            import: "@cocreate/canvas",
+            selector: "canvas[canvas]",
+            path: "../modules/canvas",
+            repo: "github.com/CoCreateJS/canvas.git"
+        },
         clipboard: {
             import: "@cocreate/clipboard",
             selector: "[actions*='clipboard'], [clipboard-query]",
