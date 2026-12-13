@@ -1,3 +1,10 @@
+# [3.2.0](https://github.com/CoCreateJS/client/compare/v3.1.1...v3.2.0) (2026-12-13)
+
+
+### Features
+
+* **canvas:** register canvas module ([72ecf1d](https://github.com/CoCreateJS/client/commit/72ecf1db16d9e1e5ba7126a4e7663296e7eaebbd))
+
 ## [3.1.1](https://github.com/CoCreateJS/client/compare/v3.1.0...v3.1.1) (2026-12-10)
 
 
