@@ -120,7 +120,7 @@ module.exports = {
         },
         evaluate: {
             import: "@cocreate/evaluate",
-            path: "../modules/evaluate",
+            path: "../core",
             repo: "github.com/cocreatejs/evaluate.git"
         },
         observer: {
