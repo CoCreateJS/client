@@ -153,11 +153,6 @@ module.exports = {
             path: "../modules/worker",
             repo: "github.com/CoCreateJS/worker.git"
         },
-        events: {
-            import: "@cocreate/events",
-            path: "../modules/events",
-            repo: "github.com/cocreatejs/events.git"
-        },
         crdt: {
             import: "@cocreate/crdt",
             selector: "[crdt='true']",
@@ -224,7 +219,6 @@ module.exports = {
         },
         elements: {
             import: "@cocreate/elements",
-            selector: "form, [src], [storage], [database], [array]",
             path: "../modules/elements",
             repo: "github.com/cocreatejs/elements.git"
         },

@@ -70,7 +70,6 @@
     "@cocreate/cursors": "^3.0.2",
     "@cocreate/element-prototype": "^3.0.2",
     "@cocreate/elements": "^3.1.1",
-    "@cocreate/events": "^3.0.2",
     "@cocreate/file": "^3.1.0",
     "@cocreate/fullscreen": "^3.0.2",
     "@cocreate/db": "^2.1.1",

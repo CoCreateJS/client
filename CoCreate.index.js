@@ -310,7 +310,6 @@ dependency("config", import(/* webpackChunkName: "config" */ "@cocreate/config")
 dependency("coson", import(/* webpackChunkName: "coson" */ "@cocreate/coson"));
 dependency("socket", import(/* webpackChunkName: "socket" */ "@cocreate/socket"));
 dependency("worker", import(/* webpackChunkName: "worker" */ "@cocreate/worker"));
-dependency("events", import(/* webpackChunkName: "events" */ "@cocreate/events"));
 lazyLoad("crdt", "[crdt='true']", () => import(/* webpackChunkName: "crdt" */ "@cocreate/crdt"));
 lazyLoad("state", "link[state_to][state_id][key], link[parse]", () => import(/* webpackChunkName: "state" */ "@cocreate/state"));
 lazyLoad("aria", "[aria-controls], [aria-selected]", () => import(/* webpackChunkName: "aria" */ "@cocreate/aria"));
@@ -320,7 +319,9 @@ lazyLoad("cssParser", "link[array][object][key], link[parse]", () => import(/* w
 lazyLoad("actions", "[actions]", () => import(/* webpackChunkName: "actions" */ "@cocreate/actions"));
 lazyLoad("render", "[render], [render-query], [template], template", () => import(/* webpackChunkName: "render" */ "@cocreate/render"));
 lazyLoad("file", "[type='file'], [actions*='upload'], [actions*='download'], [actions*='saveLocally'], [actions*='import'], [actions*='export'], [actions*='createFile'], [actions*='deleteFile'], [actions*='createDirectory'], [actions*='deleteDirectory']", () => import(/* webpackChunkName: "file" */ "@cocreate/file"));
-lazyLoad("elements", "form, [src], [storage], [database], [array]", () => import(/* webpackChunkName: "elements" */ "@cocreate/elements"));
+lazyLoad("fetch", "[src], [source], [stream]", () => import(/* webpackChunkName: "fetch" */ "@cocreate/fetch"));
+dependency("send", import(/* webpackChunkName: "send" */ "@cocreate/send"));
+dependency("elements", import(/* webpackChunkName: "elements" */ "@cocreate/elements"));
 lazyLoad("api", "[actions], [template_id]", () => import(/* webpackChunkName: "api" */ "@cocreate/api"));
 lazyLoad("plugins", "[plugin]", () => import(/* webpackChunkName: "plugins" */ "@cocreate/plugins"));
 lazyLoad("position", "[positionable], [moveable]", () => import(/* webpackChunkName: "position" */ "@cocreate/position"));
@@ -331,6 +332,7 @@ lazyLoad("search", "[search_id]", () => import(/* webpackChunkName: "search" */ 
 lazyLoad("validation", "[actions*='validate'], [required]", () => import(/* webpackChunkName: "validation" */ "@cocreate/validation"));
 lazyLoad("cursors", "input, textarea, [contenteditable]", () => import(/* webpackChunkName: "cursors" */ "@cocreate/cursors"));
 lazyLoad("editor", "[editor], code[language], [contenteditable]:not([contenteditable=\"false\"]), input[crdt=\"true\"], textarea[crdt=\"true\"], iframe[crdt=\"true\"]", () => import(/* webpackChunkName: "editor" */ "@cocreate/editor"));
+lazyLoad("canvas", "canvas[canvas]", () => import(/* webpackChunkName: "canvas" */ "@cocreate/canvas"));
 lazyLoad("clipboard", "[actions*='clipboard'], [clipboard-query]", () => import(/* webpackChunkName: "clipboard" */ "@cocreate/clipboard"));
 lazyLoad("print", "[actions*='print'], [print-query]", () => import(/* webpackChunkName: "print" */ "@cocreate/print"));
 lazyLoad("fullscreen", "[fullscreen]", () => import(/* webpackChunkName: "fullscreen" */ "@cocreate/fullscreen"));
