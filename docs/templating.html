@@ -155,10 +155,10 @@
 						scroll-query="#filter-item">
 						<h3 id="filter" class="padding-top:20px">Filter</h3>
 						<p class="padding:10px_0px line-height:1.5">
-							Add attribute filter-selector and filter-query-key
+							Use filter-query to associate controls and filter-key to declare query paths
 							to one or more elements to filter the results
 						</p>
-						<!-- <pre><code class="language-html">&lt;input filter-query-key="name" filter-selector /&gt;</code></pre> -->
+						<!-- <pre><code class="language-html">&lt;input filter-key="query.name" filter-query="$next" /&gt;</code></pre> -->
 
 						<!-- SandBox -->
 						<div
@@ -227,7 +227,7 @@
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>filter-limit</span>
+								<span>filter.limit</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -257,7 +257,7 @@
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>filter-query-key</span>
+								<span>filter-key</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -265,7 +265,7 @@
 									>optional</span
 								>
 							</h4>
-							<p>Array's object key to filter.</p>
+							<p>Declare a path such as query.name or query.age.$gte.</p>
 						</li>
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
@@ -280,14 +280,14 @@
 							</h4>
 							<p>
 								Array's object value to filter. If
-								filter-query-key defined, this attribute should
+								filter-key defined, this attribute should
 								be defined too
 							</p>
 						</li>
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>filter-value-type</span>
+								<span>value-type</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -303,7 +303,7 @@
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>filter-operator</span>
+								<span>filter.search[0].operator</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -334,7 +334,7 @@
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>filter-case-sensitive</span>
+								<span>filter.search[0].caseSensitive</span>
 								<span class="cocreate-badge success"
 									>boolean</span
 								>
@@ -348,7 +348,7 @@
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>filter-search</span>
+								<span>filter-key="search[]"</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -364,7 +364,7 @@
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>filter-sort-key</span>
+								<span>filter.sort[0].key</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -372,12 +372,12 @@
 									>optional</span
 								>
 							</h4>
-							<p>Field key to sorting.</p>
+							<p>Field path used to sort results.</p>
 						</li>
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>filter-sort-direction</span>
+								<span>filter.sort[0].direction</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -385,7 +385,7 @@
 									>optional</span
 								>
 							</h4>
-							<p>Available value: asc | desc.</p>
+							<p>Available values: asc or desc.</p>
 							<p>
 								Fetch order value on page load or when updated.
 								If attribute is empty or not used Default's to
@@ -403,7 +403,7 @@
 									>optional</span
 								>
 							</h4>
-							<p>Available value: asc | desc.</p>
+							<p>Available values: asc or desc.</p>
 							<p>
 								Fetch order value on page load or when updated.
 								If attribute is empty or not used Default's to
