@@ -44,7 +44,6 @@ module.exports = {
         {
             array: "demos",
             object: {
-                _id: "619aa8e8a8b6b4001a9dc24e",
                 "input-demo": "{{./demo/elements/input.html}}",
                 "textarea-demo": "{{./demo/elements/textarea.html}}",
                 "contenteditable-demo": "{{./demo/elements/contenteditable.html}}",
