@@ -302,7 +302,6 @@ if (typeof window !== 'undefined') {
 }
 
 dependency("utils", import(/* webpackChunkName: "utils" */ "@cocreate/utils"));
-dependency("element-prototype", import(/* webpackChunkName: "element-prototype" */ "@cocreate/element-prototype"));
 dependency("evaluate", import(/* webpackChunkName: "evaluate" */ "@cocreate/evaluate"));
 dependency("observer", import(/* webpackChunkName: "observer" */ "@cocreate/observer"));
 dependency("db", import(/* webpackChunkName: "db" */ "@cocreate/db"));

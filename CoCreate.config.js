@@ -153,11 +153,6 @@ module.exports = {
             path: "../modules/crdt",
             repo: "github.com/cocreatejs/crdt.git"
         },
-        "element-prototype": {
-            import: "@cocreate/element-prototype",
-            path: "../modules/element-prototype",
-            repo: "github.com/cocreatejs/element-prototype.git"
-        },
         elements: {
             import: "@cocreate/elements",
             path: "../modules/elements",

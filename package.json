@@ -67,7 +67,6 @@
     "@cocreate/crdt": "^3.0.2",
     "@cocreate/css-parser": "^3.0.2",
     "@cocreate/cursors": "^3.0.2",
-    "@cocreate/element-prototype": "^3.0.2",
     "@cocreate/elements": "^3.1.1",
     "@cocreate/file": "^3.1.1",
     "@cocreate/fullscreen": "^3.0.2",
