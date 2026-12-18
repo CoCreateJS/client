@@ -58,7 +58,6 @@
     "@cocreate/webpack": "^3.0.2"
   },
   "dependencies": {
-    "@cocreate/actions": "^3.0.2",
     "@cocreate/aria": "^3.0.2",
     "@cocreate/cache": "^3.0.2",
     "@cocreate/cli": "^3.1.1",

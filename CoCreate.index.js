@@ -315,7 +315,7 @@ lazyLoad("aria", "[aria-controls], [aria-selected]", () => import(/* webpackChun
 lazyLoad("cache", "[cache='true']", () => import(/* webpackChunkName: "cache" */ "@cocreate/cache"));
 dependency("pwa", import(/* webpackChunkName: "pwa" */ "@cocreate/pwa"));
 lazyLoad("cssParser", "link[array][object][key], link[parse]", () => import(/* webpackChunkName: "cssParser" */ "@cocreate/css-parser"));
-lazyLoad("actions", "[actions]", () => import(/* webpackChunkName: "actions" */ "@cocreate/actions"));
+lazyLoad("actions", "[actions]", () => import(/* webpackChunkName: "actions" */ "@cocreate/elements/src/actions.js"));
 lazyLoad("render", "[render], [render-query], [template], template", () => import(/* webpackChunkName: "render" */ "@cocreate/render"));
 lazyLoad("file", "[type='file'], [actions*='upload'], [actions*='download'], [actions*='saveLocally'], [actions*='import'], [actions*='export'], [actions*='createFile'], [actions*='deleteFile'], [actions*='createDirectory'], [actions*='deleteDirectory']", () => import(/* webpackChunkName: "file" */ "@cocreate/file"));
 lazyLoad("fetch", "[src], [source], [stream]", () => import(/* webpackChunkName: "fetch" */ "@cocreate/fetch"));

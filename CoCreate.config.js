@@ -188,10 +188,10 @@ module.exports = {
             repo: "github.com/cocreatejs/css-parser.git"
         },
         actions: {
-            import: "@cocreate/actions",
+            import: "@cocreate/elements/src/actions.js",
             selector: "[actions]",
-            path: "../modules/actions",
-            repo: "github.com/cocreatejs/actions.git"
+            path: "../modules/elements/src/actions.js",
+            repo: "github.com/cocreatejs/elements.git"
         },
         render: {
             import: "@cocreate/render",
