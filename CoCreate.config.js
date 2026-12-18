@@ -199,12 +199,6 @@ module.exports = {
             path: "../modules/actions",
             repo: "github.com/cocreatejs/actions.git"
         },
-        filter: {
-            import: "@cocreate/filter",
-            selector: "[filter-query]",
-            path: "../modules/filter",
-            repo: "github.com/cocreatejs/filter.git"
-        },
         render: {
             import: "@cocreate/render",
             selector: "[render], [render-query], [template], template",
