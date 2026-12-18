@@ -222,12 +222,6 @@ module.exports = {
             path: "../modules/elements",
             repo: "github.com/cocreatejs/elements.git"
         },
-        api: {
-            import: "@cocreate/api",
-            selector: "[actions], [template_id]",
-            path: "../modules/api",
-            repo: "github.com/cocreatejs/api.git"
-        },
         plugins: {
             import: "@cocreate/plugins",
             selector: "[plugin]",

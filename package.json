@@ -59,7 +59,6 @@
   },
   "dependencies": {
     "@cocreate/actions": "^3.0.2",
-    "@cocreate/api": "^3.1.1",
     "@cocreate/aria": "^3.0.2",
     "@cocreate/cache": "^3.0.2",
     "@cocreate/cli": "^3.1.1",
