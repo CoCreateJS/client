@@ -113,11 +113,6 @@ module.exports = {
             path: "../modules/utils",
             repo: "github.com/CoCreateJS/utils.git"
         },
-        "element-prototype": {
-            import: "@cocreate/element-prototype",
-            path: "../modules/element-prototype",
-            repo: "github.com/cocreatejs/element-prototype.git"
-        },
         evaluate: {
             import: "@cocreate/evaluate",
             path: "../modules/evaluate",
@@ -158,6 +153,16 @@ module.exports = {
             selector: "[crdt='true']",
             path: "../modules/crdt",
             repo: "github.com/cocreatejs/crdt.git"
+        },
+        "element-prototype": {
+            import: "@cocreate/element-prototype",
+            path: "../modules/element-prototype",
+            repo: "github.com/cocreatejs/element-prototype.git"
+        },
+        elements: {
+            import: "@cocreate/elements",
+            path: "../modules/elements",
+            repo: "github.com/cocreatejs/elements.git"
         },
         state: {
             import: "@cocreate/state",
@@ -216,11 +221,6 @@ module.exports = {
             import: "@cocreate/send",
             path: "../modules/send",
             repo: "github.com/CoCreateJS/send.git"
-        },
-        elements: {
-            import: "@cocreate/elements",
-            path: "../modules/elements",
-            repo: "github.com/cocreatejs/elements.git"
         },
         plugins: {
             import: "@cocreate/plugins",
