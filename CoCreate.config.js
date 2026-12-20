@@ -228,12 +228,6 @@ module.exports = {
             path: "../modules/position",
             repo: "github.com/cocreatejs/position.git"
         },
-        scroll: {
-            import: "@cocreate/scroll",
-            selector: "[scroll], [scroll-to], [scrollable-x], [scrollable-y]",
-            path: "../modules/scroll",
-            repo: "github.com/cocreatejs/scroll.git"
-        },
         resize: {
             import: "@cocreate/resize",
             selector: "[resize], [height='auto']",
