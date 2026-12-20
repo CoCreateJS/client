@@ -324,7 +324,6 @@ dependency("elements", import(/* webpackChunkName: "elements" */ "@cocreate/elem
 lazyLoad("api", "[actions], [template_id]", () => import(/* webpackChunkName: "api" */ "@cocreate/api"));
 lazyLoad("plugins", "[plugin]", () => import(/* webpackChunkName: "plugins" */ "@cocreate/plugins"));
 lazyLoad("position", "[positionable], [moveable]", () => import(/* webpackChunkName: "position" */ "@cocreate/position"));
-lazyLoad("scroll", "[scroll], [scroll-to], [scrollable-x], [scrollable-y]", () => import(/* webpackChunkName: "scroll" */ "@cocreate/scroll"));
 lazyLoad("resize", "[resize], [height='auto']", () => import(/* webpackChunkName: "resize" */ "@cocreate/resize"));
 lazyLoad("users", "[session], [actions*='signUp'], [actions*='signIn'], [actions*='signOut'], [user-status]", () => import(/* webpackChunkName: "users" */ "@cocreate/users"));
 lazyLoad("search", "[search_id]", () => import(/* webpackChunkName: "search" */ "@cocreate/search"));
