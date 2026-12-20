@@ -48,14 +48,16 @@
 		</script>
 
 		<link rel="manifest" href="/manifest.webmanifest" />
-	</head>
+	<style>
+[intersection-is-visible="true"] { color: dodgerblue; }
+</style>
+</head>
 
 	<body>
 		<nav
 			content_id="content"
-			scroll="sticky-nav,"
-			scroll-up="5"
-			scroll-down="5"
+			scroll-up-target="$document" scroll-up.data-scroll-direction="up"
+			scroll-down-target="$document" scroll-down.data-scroll-direction="down"
 			path="../"
 			src="../components/navbar.html"></nav>
 
@@ -127,9 +129,7 @@
 				<div
 					class="flex-grow:1 width:300px padding:0px_10px margin:20px_0px">
 					<section
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#fetch-item">
+						intersection intersection-trigger="both">
 						<h2
 							id="fetch"
 							class="border-bottom:1px_solid_lightgrey padding:5px_0px">
@@ -150,9 +150,7 @@
 					</section>
 					<section
 						class="padding:35px_0px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#filter-item">
+						intersection intersection-trigger="both">
 						<h3 id="filter" class="padding-top:20px">Filter</h3>
 						<p class="padding:10px_0px line-height:1.5">
 							Use filter-query to associate controls and filter-key to declare query paths

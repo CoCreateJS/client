@@ -48,14 +48,16 @@
 		</script>
 
 		<link rel="manifest" href="/manifest.webmanifest" />
-	</head>
+	<style>
+[intersection-is-visible="true"] { color: dodgerblue; }
+</style>
+</head>
 
 	<body>
 		<nav
 			content_id="content"
-			scroll="sticky-nav,"
-			scroll-up="5"
-			scroll-down="5"
+			scroll-up-target="$document" scroll-up.data-scroll-direction="up"
+			scroll-down-target="$document" scroll-down.data-scroll-direction="down"
 			path="../"
 			src="../components/navbar.html"></nav>
 
@@ -130,9 +132,7 @@
 				<div
 					class="flex-grow:1 width:300px padding:0px_10px margin:20px_0px">
 					<section
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#collaboration-item">
+						intersection intersection-trigger="both">
 						<h2
 							id="collaborative_elements"
 							class="border-bottom:1px_solid_lightgrey padding:5px_0px">
@@ -168,9 +168,7 @@
 					<section
 						id="input"
 						class="padding:35px_0px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#input-item">
+						intersection intersection-trigger="both">
 						<h3 class="padding-top:20px">Input</h3>
 						<!--<p class="padding:10px_0px line-height:1.5">Now that you have the form tag in place lets add some new inputs or update your current inputs connecting them to the CoCreateJS.</p>-->
 						<!--<pre><code class="language-html">&lt;textarea array="" object="" key="name"&gt;&lt;/textarea&gt;</code></pre>-->
@@ -186,9 +184,7 @@
 					<section
 						id="textarea"
 						class="padding:35px_0px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#textarea-item">
+						intersection intersection-trigger="both">
 						<h3 class="padding-top:20px">Textarea</h3>
 						<!--<p class="padding:10px_0px line-height:1.5">Now that you have the form tag in place lets add some new inputs or update your current inputs connecting them to the CoCreateJS.</p>-->
 						<!--<pre><code class="language-html">&lt;textarea array="" object="" key="name"&gt;&lt;/textarea&gt;</code></pre>-->
@@ -203,9 +199,7 @@
 					<section
 						id="contenteditable"
 						class="padding:35px_0px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#contenteditable-item">
+						intersection intersection-trigger="both">
 						<h3 class="padding-top:20px">Contenteditable</h3>
 						<p class="padding:10px_0px line-height:1.5">
 							Add attribute contenteditbale to any html and
@@ -228,9 +222,7 @@
 					<section
 						id="radio"
 						class="padding:35px_0px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#radio-item">
+						intersection intersection-trigger="both">
 						<h3 class="padding-top:20px">Radio</h3>
 						<!--<p class="padding:10px_0px line-height:1.5">Now that you have the form tag in place lets add some new inputs or update your current inputs connecting them to the CoCreateJS.</p>-->
 						<!--<pre><code class="language-html">&lt;input type="text" array="contacts" object="" key="name"&gt;</code></pre>-->
@@ -246,9 +238,7 @@
 					<section
 						id="checkbox"
 						class="padding:35px_0px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#checkbox-item">
+						intersection intersection-trigger="both">
 						<h3 class="padding-top:20px">Checkbox</h3>
 						<!--<p class="padding:10px_0px line-height:1.5">Now that you have the form tag in place lets add some new inputs or update your current inputs connecting them to the CoCreateJS.</p>-->
 						<!--<pre><code class="language-html">&lt;input type="checkbox" array="contacts" object="" key="name"&gt;</code></pre>-->
@@ -264,9 +254,7 @@
 					<section
 						id="select"
 						class="padding:35px_0px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#select-item">
+						intersection intersection-trigger="both">
 						<h3 class="padding-top:20px">Select</h3>
 						<!-- <p class="padding:10px_0px line-height:1.5">Now that you have the form tag in place lets add some new inputs or update your current inputs connecting them to the CoCreateJS.</p> -->
 
@@ -281,9 +269,7 @@
 					<section
 						id="form"
 						class="padding-top:35px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#form-item">
+						intersection intersection-trigger="both">
 						<h3 class="padding-top:20px">Form</h3>
 						<p class="padding:10px_0px line-height:1.5">
 							The form tag is used for grouping elements and
@@ -304,9 +290,7 @@
 					<section
 						id="actions"
 						class="padding-top:35px"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#actions-item">
+						intersection intersection-trigger="both">
 						<h3 class="padding-top:20px">Actions</h3>
 						<p class="padding:10px_0px line-height:1.5">
 							The actions attribute is used to trigger one or more

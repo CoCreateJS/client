@@ -52,15 +52,17 @@
 		</script>
 
 		<link rel="manifest" href="/manifest.webmanifest" />
-	</head>
+	<style>
+[intersection-is-visible="true"] { color: dodgerblue; }
+</style>
+</head>
 
 	<body>
 		<!-- Navbar -->
 		<nav
 			content_id="content"
-			scroll="sticky-nav,"
-			scroll-up="5"
-			scroll-down="5"
+			scroll-up-target="$document" scroll-up.data-scroll-direction="up"
+			scroll-down-target="$document" scroll-down.data-scroll-direction="down"
 			path="../"
 			src="../components/navbar.html"></nav>
 
@@ -69,9 +71,7 @@
 				<div
 					id="introduction"
 					class="margin-top:10px"
-					scroll
-					scroll-intersect="color:dodgerblue"
-					scroll-query="">
+					intersection intersection-trigger="both">
 					<span
 						class="display:flex align-items:center width:fit-content"
 						hover="display:block!important"
@@ -114,9 +114,7 @@
 				<div
 					id="introduction1"
 					class="margin-top:70px"
-					scroll
-					scroll-intersect="color:dodgerblue"
-					scroll-query="">
+					intersection intersection-trigger="both">
 					<span
 						class="display:flex align-items:center width:fit-content"
 						hover="display:block!important"
