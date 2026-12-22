@@ -139,7 +139,8 @@
 							State attributes from elements to elements within
 							same page or across multiple tabs and windows.
 						</p>
-						<pre><code class="language-html">&lt;a actions="state" state-object="test" state_to="A unique id"&gt;&lt;/a&gt;</code></pre>
+						<pre><code class="language-html">&lt;button actions="state" state-controls="profile" state.name="Ada"&gt;Save&lt;/button&gt;
+&lt;div id="profile"&gt;&lt;/div&gt;</code></pre>
 
 						<!-- SandBox -->
 						<div
@@ -274,7 +275,7 @@
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>state_id</span>
+								<span>id</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -282,12 +283,12 @@
 									>required</span
 								>
 							</h4>
-							<p>A uinque id to receive state attribute.</p>
+							<p>Native HTML id identifying the destination element.</p>
 						</li>
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">
 							<h4>
-								<span>state_to</span>
+								<span>state-controls</span>
 								<span class="cocreate-badge success"
 									>string</span
 								>
@@ -295,7 +296,7 @@
 									>required</span
 								>
 							</h4>
-							<p>id where the attributes will be stated to.</p>
+							<p>Comma-separated native IDs that receive the collected State data.</p>
 						</li>
 						<li
 							class="padding:15px_0px border-bottom:1px_solid_lightgrey">

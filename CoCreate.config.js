@@ -122,6 +122,11 @@ module.exports = {
             path: "../modules/observer",
             repo: "github.com/cocreatejs/observer.git"
         },
+        "lazy-loader": {
+            import: "@cocreate/lazy-loader",
+            path: "../modules/lazy-loader",
+            repo: "github.com/cocreatejs/lazy-loader.git"
+        },
         db: {
             import: "@cocreate/db",
             path: "../modules/db",
@@ -144,14 +149,9 @@ module.exports = {
         },
         worker: {
             import: "@cocreate/worker",
+            selector: "[worker]",
             path: "../modules/worker",
             repo: "github.com/CoCreateJS/worker.git"
-        },
-        crdt: {
-            import: "@cocreate/crdt",
-            selector: "[crdt='true']",
-            path: "../modules/crdt",
-            repo: "github.com/cocreatejs/crdt.git"
         },
         elements: {
             import: "@cocreate/elements",
@@ -160,9 +160,9 @@ module.exports = {
         },
         state: {
             import: "@cocreate/state",
-            selector: "link[state_to][state_id][key], link[parse]",
+            selector: "[state], [state-controls], [state-query]",
             path: "../modules/state",
-            repo: "github.com/cocreatejs/state.git"
+            repo: "github.com/CoCreateJS/state.git"
         },
         aria: {
             import: "@cocreate/aria",
@@ -176,22 +176,23 @@ module.exports = {
             path: "../modules/cache",
             repo: "github.com/cocreatejs/cache.git"
         },
+        "service-worker": {
+            import: "@cocreate/service-worker",
+            selector: "[service-worker]",
+            path: "../modules/service-worker",
+            repo: "github.com/CoCreateJS/service-worker.git"
+        },
         pwa: {
             import: "@cocreate/pwa",
+            selector: "[actions*='install']",
             path: "../modules/pwa",
-            repo: "github.com/cocreatejs/pwa.git"
+            repo: "github.com/CoCreateJS/pwa.git"
         },
         cssParser: {
             import: "@cocreate/css-parser",
             selector: "link[array][object][key], link[parse]",
             path: "../modules/css-parser",
             repo: "github.com/cocreatejs/css-parser.git"
-        },
-        actions: {
-            import: "@cocreate/elements/src/actions.js",
-            selector: "[actions]",
-            path: "../modules/elements/src/actions.js",
-            repo: "github.com/cocreatejs/elements.git"
         },
         render: {
             import: "@cocreate/render",
@@ -252,6 +253,12 @@ module.exports = {
             path: "../modules/validation",
             repo: "github.com/cocreatejs/validation.git"
         },
+        crdt: {
+            import: "@cocreate/crdt",
+            selector: "[crdt='true']",
+            path: "../modules/crdt",
+            repo: "github.com/cocreatejs/crdt.git"
+        },
         cursors: {
             import: "@cocreate/cursors",
             selector: "input, textarea, [contenteditable]",
@@ -302,10 +309,6 @@ module.exports = {
         docs: {
             path: "../modules/docs",
             repo: "github.com/cocreatejs/docs.git"
-        },
-        "lazy-loader": {
-            path: "../modules/lazy-loader",
-            repo: "github.com/cocreatejs/lazy-loader.git"
         },
         "scrollbar": {
             path: "../modules/scrollbar",
