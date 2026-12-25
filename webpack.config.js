@@ -286,7 +286,7 @@ export default async (env, argv) => {
                     utils: {
                         test: /[\\/]modules[\\/]utils[\\/]src[\\/]modules[\\/]/,
                         name: getUtilsChunkName,
-                        chunks: "all",
+                        chunks: "async",
                         enforce: true,
                         priority: 30,
                         reuseExistingChunk: true
