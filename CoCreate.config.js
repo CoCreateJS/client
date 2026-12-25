@@ -253,17 +253,11 @@ module.exports = {
             path: "../modules/validation",
             repo: "github.com/cocreatejs/validation.git"
         },
-        crdt: {
-            import: "@cocreate/crdt",
+        collaboration: {
+            import: "@cocreate/collaboration",
             selector: "[crdt='true']",
             path: "../modules/crdt",
-            repo: "github.com/cocreatejs/crdt.git"
-        },
-        cursors: {
-            import: "@cocreate/cursors",
-            selector: "input, textarea, [contenteditable]",
-            path: "../modules/cursors",
-            repo: "github.com/cocreatejs/cursors.git"
+            repo: "github.com/CoCreateJS/collaboration.git"
         },
         editor: {
             import: "@cocreate/editor",
