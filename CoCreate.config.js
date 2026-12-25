@@ -255,13 +255,13 @@ module.exports = {
         },
         collaboration: {
             import: "@cocreate/collaboration",
-            selector: "[crdt='true']",
+            selector: "[collaboration='true']",
             path: "../modules/crdt",
             repo: "github.com/CoCreateJS/collaboration.git"
         },
         editor: {
             import: "@cocreate/editor",
-            selector: "[editor], code[language], [contenteditable]:not([contenteditable=\"false\"]), input[crdt=\"true\"], textarea[crdt=\"true\"], iframe[crdt=\"true\"]",
+            selector: "[editor], code[language], [contenteditable]:not([contenteditable=\"false\"]), input[collaboration=\"true\"], textarea[collaboration=\"true\"], iframe[collaboration=\"true\"]",
             path: "../modules/editor",
             repo: "github.com/cocreatejs/editor.git"
         },

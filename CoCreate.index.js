@@ -327,8 +327,8 @@ lazyLoad("resize", "[resize], [height='auto']", () => import(/* webpackChunkName
 lazyLoad("users", "[session], [actions*='signUp'], [actions*='signIn'], [actions*='signOut'], [user-status]", () => import(/* webpackChunkName: "users" */ "@cocreate/users"));
 lazyLoad("search", "[search_id]", () => import(/* webpackChunkName: "search" */ "@cocreate/search"));
 lazyLoad("validation", "[actions*='validate'], [required]", () => import(/* webpackChunkName: "validation" */ "@cocreate/validation"));
-lazyLoad("collaboration", "[crdt='true']", () => import(/* webpackChunkName: "collaboration" */ "@cocreate/collaboration"));
-lazyLoad("editor", "[editor], code[language], [contenteditable]:not([contenteditable=\"false\"]), input[crdt=\"true\"], textarea[crdt=\"true\"], iframe[crdt=\"true\"]", () => import(/* webpackChunkName: "editor" */ "@cocreate/editor"));
+lazyLoad("collaboration", "[collaboration='true']", () => import(/* webpackChunkName: "collaboration" */ "@cocreate/collaboration"));
+lazyLoad("editor", "[editor], code[language], [contenteditable]:not([contenteditable=\"false\"]), input[collaboration=\"true\"], textarea[collaboration=\"true\"], iframe[collaboration=\"true\"]", () => import(/* webpackChunkName: "editor" */ "@cocreate/editor"));
 lazyLoad("canvas", "canvas[canvas]", () => import(/* webpackChunkName: "canvas" */ "@cocreate/canvas"));
 lazyLoad("clipboard", "[actions*='clipboard'], [clipboard-query]", () => import(/* webpackChunkName: "clipboard" */ "@cocreate/clipboard"));
 lazyLoad("print", "[actions*='print'], [print-query]", () => import(/* webpackChunkName: "print" */ "@cocreate/print"));
