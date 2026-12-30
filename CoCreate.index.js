@@ -319,7 +319,7 @@ lazyLoad("pwa", "[actions*='install']", () => import(/* webpackChunkName: "pwa" 
 lazyLoad("cssParser", "link[array][object][key], link[parse]", () => import(/* webpackChunkName: "cssParser" */ "@cocreate/css-parser"));
 lazyLoad("render", "[render], [render-query], [template], template", () => import(/* webpackChunkName: "render" */ "@cocreate/render"));
 lazyLoad("file", "[type='file'], [actions*='upload'], [actions*='download'], [actions*='saveLocally'], [actions*='import'], [actions*='export'], [actions*='createFile'], [actions*='deleteFile'], [actions*='createDirectory'], [actions*='deleteDirectory']", () => import(/* webpackChunkName: "file" */ "@cocreate/file"));
-lazyLoad("fetch", "[src], [source], [stream]", () => import(/* webpackChunkName: "fetch" */ "@cocreate/fetch"));
+lazyLoad("fetch", "[src], [source]", () => import(/* webpackChunkName: "fetch" */ "@cocreate/fetch"));
 lazyLoad("plugins", "[plugin]", () => import(/* webpackChunkName: "plugins" */ "@cocreate/plugins"));
 lazyLoad("position", "[positionable], [moveable]", () => import(/* webpackChunkName: "position" */ "@cocreate/position"));
 lazyLoad("resize", "[resize], [height='auto']", () => import(/* webpackChunkName: "resize" */ "@cocreate/resize"));

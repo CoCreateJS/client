@@ -208,7 +208,7 @@ module.exports = {
         },
         fetch: {
             import: "@cocreate/fetch",
-            selector: "[src], [source], [stream]",
+            selector: "[src], [source]",
             path: "../modules/fetch",
             repo: "github.com/cocreatejs/fetch.git"
         },
