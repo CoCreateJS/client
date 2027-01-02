@@ -3,9 +3,9 @@ module.exports = {
     key: "",
     host: {
         $branch: {
-            main: "wss://CoCreateJS.com",
-            dev: "wss://dev.CoCreateJS.com",
-            test: "wss://test.CoCreateJS.com"
+            main: "CoCreateJS.com",
+            dev: "dev.CoCreateJS.com",
+            test: "test.CoCreateJS.com"
         }
     },
     directories: [
