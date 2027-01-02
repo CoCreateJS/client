@@ -236,7 +236,8 @@ export default async (env, argv) => {
                             options: {
                                 target: "es2017",
                                 supported: {
-                                    "import-meta": true
+                                    "import-meta": true,
+                                    "top-level-await": true
                                 }
                             }
                         },
